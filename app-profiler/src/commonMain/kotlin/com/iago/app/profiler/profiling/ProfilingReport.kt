@@ -16,7 +16,7 @@ data class ProfilingReport(
 ) {
     @OptIn(ExperimentalSerializationApi::class)
     @EncodeDefault
-    var code: String? = null
+    var codes: List<String> = emptyList()
 
     @OptIn(ExperimentalSerializationApi::class)
     @EncodeDefault
